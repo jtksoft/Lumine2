@@ -137,7 +137,7 @@ PYTHON="$APP_DIR/.venv/bin/python"
 "$PYTHON" -c 'import sys; assert sys.version_info[:2] == (3, 13), "server/.venv must use Python 3.13"'
 # 先安装 CUDA 版 PyTorch，再让项目 CUDA 扩展使用同一环境编译。
 # Install CUDA-enabled PyTorch first, then compile project CUDA extensions against it.
-"$PYTHON" -m pip install --upgrade pip setuptools wheel packaging ninja
+"$PYTHON" -m pip install --upgrade pip setuptools wheel packaging ninja psutil
 "$PYTHON" -m pip install torch==2.12.0 torchvision==0.27.0 --index-url https://download.pytorch.org/whl/cu130
 "$PYTHON" -m pip install --no-build-isolation -e "$APP_DIR"
 GPU_ARCH=$("$PYTHON" -c 'import torch; m,n=torch.cuda.get_device_capability(); print(f"{m}{n}")')

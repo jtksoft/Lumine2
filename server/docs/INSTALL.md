@@ -138,7 +138,7 @@ Create a Python environment, then install PyTorch and the project dependencies. 
 ```bash
 python3.13 -m venv .venv
 source .venv/bin/activate
-python -m pip install --upgrade pip setuptools wheel packaging ninja
+python -m pip install --upgrade pip setuptools wheel packaging ninja psutil
 ```
 
 **Install PyTorch and project dependencies**
