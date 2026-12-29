@@ -12,6 +12,11 @@
       "handoff_release_keys": ["W", "A", "S", "D"],
       "process_name": "GenshinImpact.exe"
     },
+    "currency_wars_en": {
+      "instruction": "Play Currency Wars: continue the current run or start an Overclock Gambit run, and clear all three Planes with as much Squad HP as possible",
+      "handoff_release_keys": ["W", "A", "S", "D"],
+      "process_name": "StarRail.exe"
+    },
     "cyberpunk_2077_cn": {
       "instruction": "推进游戏主线剧情",
       "handoff_release_keys": ["W", "A", "S", "D"],
